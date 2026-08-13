@@ -4,7 +4,7 @@ import Nav from "@/components/nav";
 import Footer from "@/components/footer";
 
 export const metadata: Metadata = {
-  title: "Awesome GitHub Stats — Life-Stats Widgets for GitHub READMEs",
+  title: "Awesome GitHub Stats - Life-Stats Widgets for GitHub READMEs",
   description:
     "Embeddable SVG cards for GitHub READMEs that track your life outside code — gym streaks, gaming hours, reading progress, and what you're currently learning.",
   keywords: [

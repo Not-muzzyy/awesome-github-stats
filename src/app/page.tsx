@@ -6,8 +6,8 @@
  * Below: interactive configurator with live card previews.
  * Below that: all 4 card demo gallery, then setup instructions.
  */
-
 import CardConfigurator from "@/components/card-configurator";
+import BadgeGallery from "@/components/badge-gallery";
 
 export default function Home() {
   return (
@@ -22,24 +22,37 @@ export default function Home() {
               <span className="hero-accent">on your GitHub profile.</span>
             </h1>
             <p className="hero-lede">
-              Embeddable SVG cards for gym streaks, gaming hours, reading
-              progress, and what you&apos;re learning — in the same clean visual
-              language devs already trust from github-readme-stats.
+              Embeddable SVG cards for gym streaks, gaming hours, and reading
+              progress, plus an arsenal of 80+ dynamic Octicon badges — perfectly matching the clean visual
+              language devs already trust.
             </p>
             <div className="hero-cta">
               <a href="#generator" className="btn btn-primary">
                 Generate your card
               </a>
+              <a href="#badges" className="btn btn-secondary">
+                Browse Badges
+              </a>
               <a href="#gallery" className="btn btn-secondary">
                 See examples
               </a>
             </div>
+            
+            <a href="https://github.com/Not-muzzyy/awesome-github-stats" target="_blank" rel="noopener noreferrer" className="hero-star-banner">
+              <span className="hero-star-icon">
+                <svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor">
+                  <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"></path>
+                </svg>
+              </span>
+              <span className="hero-star-text">Proudly open source. <strong>Star us on GitHub</strong></span>
+              <span className="hero-star-arrow">→</span>
+            </a>
             <div className="hero-code">
               <code>
                 <span className="code-muted">![</span>Gym Streak
                 <span className="code-muted">](</span>
                 <span className="code-accent">
-                  https://your-app.vercel.app/api/card/gym
+                  https://dont-copy-this/api/card/gym
                 </span>
                 <span className="code-muted">)</span>
               </code>
@@ -166,6 +179,17 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Badges Gallery */}
+      <section className="badges-section" id="badges">
+        <div className="container">
+          <h2 className="section-title">80+ Octicon Badges</h2>
+          <p className="section-lede">
+            Click any badge below to instantly copy its markdown for your README.
+          </p>
+          <BadgeGallery />
+        </div>
+      </section>
+
       <style>{`
         .page {
           display: flex;
@@ -205,8 +229,69 @@ export default function Home() {
         .hero-cta {
           display: flex;
           gap: var(--space-sm);
-          margin-bottom: var(--space-2xl);
+          margin-bottom: var(--space-xl);
           flex-wrap: wrap;
+        }
+
+        .hero-star-banner {
+          display: inline-flex;
+          align-items: center;
+          gap: var(--space-sm);
+          padding: 6px 12px 6px 6px;
+          border-radius: var(--radius-pill);
+          background: oklch(from var(--color-accent) l c h / 0.1);
+          border: 1px solid oklch(from var(--color-accent) l c h / 0.2);
+          color: var(--color-ink);
+          font-size: var(--text-sm);
+          text-decoration: none;
+          margin-bottom: var(--space-2xl);
+          transition: all var(--dur-normal) ease;
+        }
+
+        .hero-star-banner:hover {
+          background: oklch(from var(--color-accent) l c h / 0.15);
+          border-color: oklch(from var(--color-accent) l c h / 0.3);
+          transform: translateY(-1px);
+        }
+
+        .hero-star-icon {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 24px;
+          height: 24px;
+          border-radius: 50%;
+          background: var(--color-accent);
+          color: #fff;
+          animation: pulse-glow 2s infinite alternate;
+        }
+
+        .hero-star-banner:hover .hero-star-icon svg {
+          animation: star-spin 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+
+        .hero-star-text strong {
+          font-weight: 600;
+        }
+
+        .hero-star-arrow {
+          color: var(--color-accent);
+          transition: transform var(--dur-fast);
+        }
+
+        .hero-star-banner:hover .hero-star-arrow {
+          transform: translateX(3px);
+        }
+
+        @keyframes pulse-glow {
+          0% { box-shadow: 0 0 0 0 oklch(from var(--color-accent) l c h / 0.4); }
+          100% { box-shadow: 0 0 0 6px oklch(from var(--color-accent) l c h / 0); }
+        }
+
+        @keyframes star-spin {
+          0% { transform: scale(1) rotate(0deg); }
+          50% { transform: scale(1.2) rotate(18deg); }
+          100% { transform: scale(1) rotate(72deg); }
         }
 
         .hero-code {
@@ -236,11 +321,13 @@ export default function Home() {
         .gallery,
         .generator,
         .how-it-works,
-        .themes-section {
+        .themes-section,
+        .badges-section {
           padding: var(--space-4xl) 0;
         }
 
-        .gallery {
+        .gallery,
+        .badges-section {
           background: var(--color-paper-2);
         }
 

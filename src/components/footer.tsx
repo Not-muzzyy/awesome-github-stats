@@ -18,7 +18,7 @@ export default function Footer() {
 
         <div className="footer-links">
           <a
-            href="https://github.com"
+            href="https://github.com/Not-muzzyy/awesome-github-stats"
             target="_blank"
             rel="noopener noreferrer"
           >
