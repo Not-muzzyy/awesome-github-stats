@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 213" width="340" height="213">
+  <title>Currently Learning</title>
+  <desc>Awesome GitHub Stats card: Currently Learning</desc>
+
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <filter id="card-shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2" result="blur" />
+      <feOffset in="blur" dx="0" dy="1" result="offsetBlur" />
+      <feFlood flood-color="#e6edf3" flood-opacity="0.08" result="color"/>
+      <feComposite in="color" in2="offsetBlur" operator="in" result="shadow"/>
+      <feMerge>
+        <feMergeNode in="shadow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+    <style>
+      * { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; }
+      .display { font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; font-weight: 600; }
+      .mono { font-family: 'Courier New', monospace; }
+      .label { font-size: 11px; fill-opacity: 0.7; }
+      .value { font-size: 14px; font-weight: 600; }
+      .title { font-size: 14px; font-weight: 700; letter-spacing: -0.01em; }
+      .subtitle { font-size: 11px; fill-opacity: 0.55; }
+      .small { font-size: 10px; }
+      .icon-text { font-size: 16px; }
+    </style>
+  
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="338" height="211" rx="8" fill="url(#card-bg)" stroke="#30363d" stroke-width="1" filter="url(#card-shadow)" />
+
+  <!-- Header rule -->
+  <line x1="20" y1="42" x2="320" y2="42" stroke="#30363d" stroke-width="1" />
+
+  <!-- Card content -->
+  
+    
+    <g transform="translate(16, 11)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="#58a6ff">
+        <path d="M12.292 2.06v-.001l11.25 4.75a.749.749 0 0 1 0 1.382L19 10.108V15a.75.75 0 0 1-.11.391h-.001a2.84 2.84 0 0 1-.392.482c-.249.256-.625.58-1.163.896-1.08.638-2.776 1.23-5.334 1.23-.673 0-1.286-.041-1.846-.113a.75.75 0 0 1 .192-1.487c.492.063 1.042.1 1.654.1 2.317 0 3.746-.533 4.572-1.021.31-.178.596-.397.849-.65l.079-.085V10.74l-5.208 2.2a.75.75 0 0 1-.584 0L5.75 10.424v3.17c.502.129.96.391 1.327.758.579.578.923 1.41.923 2.428v4.5a.761.761 0 0 1-.345.634 2.157 2.157 0 0 1-.21.117 3.923 3.923 0 0 1-.52.213A6.121 6.121 0 0 1 5 22.532a6.092 6.092 0 0 1-1.925-.288 4.065 4.065 0 0 1-.52-.213 1.816 1.816 0 0 1-.22-.124.757.757 0 0 1-.335-.624v-4.5c0-1.02.344-1.85.923-2.43a2.904 2.904 0 0 1 1.327-.757V9.793L.458 8.19a.75.75 0 0 1 0-1.38l11.25-4.75a.75.75 0 0 1 .584 0ZM12 11.436 21.322 7.5 12 3.564 2.678 7.5ZM5 15c-.377 0-.745.141-1.017.413-.265.265-.483.7-.483 1.368v4.022c.299.105.797.228 1.5.228s1.201-.123 1.5-.228V16.78c0-.669-.218-1.103-.483-1.368A1.433 1.433 0 0 0 5 15Z"/>
+      </svg>
+    </g>
+    <text x="44" y="28" class="title" fill="#e6edf3">Currently Learning</text>
+  
+  
+    <!-- Streak Badge -->
+    <g transform="translate(264, 16)">
+      <rect x="0" y="0" width="56" height="20" rx="10" fill="#58a6ff15" />
+      <g transform="translate(6, 2)">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="#58a6ff">
+          <path d="M12 2c0 0-4.5 4.5-4.5 9.5 0 2.5 1.5 4.5 3.5 5.5.5.25.75-.25.5-.75-.5-1-1-2-1-3 0-2 1.5-3 3-4.5.5-.5 1-1.5 1-2.5 0-.75-.5-1.5-1-2-.5-.5-1.5-2.25-1.5-2.25z"/><path d="M12.5 7.5c1.5 2 3.5 4 3.5 6.5 0 2.2-1.8 4-4 4s-4-1.8-4-4c0-1.5.5-2.5 1.5-3.5.5.5 1 1 1 2 0 1.5 2 2.5 2 4.5 0-2-1-3-1.5-4-.25-.5-.5-1-.5-1.5 0-.5.25-1 .5-1.5.5-.5 1-.5 1.5-1z" opacity="0.6"/>
+        </svg>
+      </g>
+      <text x="36" y="14" text-anchor="middle" class="small" fill="#58a6ff" style="font-weight:600" dominant-baseline="middle">23d</text>
+    </g>
+    <svg x="20" y="53" width="16" height="16" viewBox="0 0 24 24" fill="#e6edf3"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+    <text x="42" y="65" class="small" fill="#e6edf3" style="font-weight:500">Rust</text>
+    <text x="280" y="65" text-anchor="end" class="small" fill="#58a6ff">45%</text>
+    
+    <rect x="20" y="71" width="240" height="6" rx="3" fill="#161b22" />
+    <rect x="20" y="71" width="108" height="6" rx="3" fill="#58a6ff">
+      <title>45%</title>
+    </rect>
+  
+  
+    <svg x="20" y="89" width="16" height="16" viewBox="0 0 24 24" fill="#e6edf3"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+    <text x="42" y="101" class="small" fill="#e6edf3" style="font-weight:500">System Design</text>
+    <text x="280" y="101" text-anchor="end" class="small" fill="#3fb950">72%</text>
+    
+    <rect x="20" y="107" width="240" height="6" rx="3" fill="#161b22" />
+    <rect x="20" y="107" width="172.8" height="6" rx="3" fill="#3fb950">
+      <title>72%</title>
+    </rect>
+  
+  
+    <svg x="20" y="125" width="16" height="16" viewBox="0 0 24 24" fill="#e6edf3"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+    <text x="42" y="137" class="small" fill="#e6edf3" style="font-weight:500">Machine Learning</text>
+    <text x="280" y="137" text-anchor="end" class="small" fill="#8b5cf6">28%</text>
+    
+    <rect x="20" y="143" width="240" height="6" rx="3" fill="#161b22" />
+    <rect x="20" y="143" width="67.2" height="6" rx="3" fill="#8b5cf6">
+      <title>28%</title>
+    </rect>
+  
+  
+
+  <!-- Footer -->
+  <text x="320" y="203" text-anchor="end" class="small" fill="#8b949e" opacity="0.4">awesome-github-stats</text>
+</svg>

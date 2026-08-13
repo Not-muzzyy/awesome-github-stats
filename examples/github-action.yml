@@ -1,0 +1,48 @@
+# SideQuest Stats — Example GitHub Action
+#
+# This workflow commits your life-stats.json on a daily schedule.
+# Fork this into your .github/workflows/ directory.
+#
+# If you update your life-stats.json manually (via commit or web form),
+# the SVG card at /api/card/[type] will reflect the new data on next cache refresh (~1 hour).
+
+name: Update Life Stats
+
+on:
+  schedule:
+    # Run daily at 6:00 AM UTC
+    - cron: '0 6 * * *'
+  workflow_dispatch: # Allow manual trigger
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check life-stats.json exists
+        run: |
+          if [ ! -f life-stats.json ]; then
+            echo "life-stats.json not found — copy examples/life-stats.example.json to the repo root."
+            exit 1
+          fi
+
+      # Optional: Fetch Steam data if STEAM_API_KEY is set
+      - name: Fetch Steam hours (optional)
+        if: ${{ secrets.STEAM_API_KEY != '' }}
+        env:
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+        run: |
+          echo "Steam API integration runs server-side at card render time."
+          echo "Set STEAM_API_KEY as an environment variable on your Vercel deployment."
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add life-stats.json
+          git diff --staged --quiet || git commit -m "chore: update life-stats [skip ci]"
+          git push

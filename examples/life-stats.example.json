@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema",
+  "description": "SideQuest Stats — life-stats data file. Commit this to your repo and embed the card URL in your README.",
+  
+  "username": "your-github-username",
+  "cards": [
+    {
+      "type": "gym",
+      "title": "Gym Streak",
+      "currentStreak": 14,
+      "longestStreak": 45,
+      "totalWorkouts": 312,
+      "lastWorkout": "2 hours ago",
+      "weeklyGoal": 5,
+      "weeklyProgress": [true, true, false, true, true, false, false]
+    },
+    {
+      "type": "gaming",
+      "title": "Gaming Stats",
+      "totalHours": 2847,
+      "currentGame": "Elden Ring",
+      "currentGameHours": 3.5,
+      "steamId": "",
+      "topGames": [
+        { "name": "Elden Ring", "hours": 342 },
+        { "name": "Baldur's Gate 3", "hours": 280 },
+        { "name": "Hollow Knight", "hours": 156 }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Reading Progress",
+      "booksRead": 8,
+      "booksGoal": 24,
+      "currentBook": "Designing Data-Intensive Applications",
+      "currentProgress": 67,
+      "pagesRead": 2340,
+      "animeWatched": 42,
+      "animeGoal": 50
+    },
+    {
+      "type": "learning",
+      "title": "Currently Learning",
+      "streakDays": 23,
+      "topics": [
+        { "name": "Rust", "progress": 45, "icon": "🦀" },
+        { "name": "System Design", "progress": 72, "icon": "🏗️" },
+        { "name": "Machine Learning", "progress": 28, "icon": "🤖" }
+      ]
+    }
+  ]
+}
